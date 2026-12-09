@@ -2,7 +2,7 @@
 
 Выполнил Игорь Гергет
 
-Из папки проекта запусти PostgreSQL и приложение с JDK 21
+Из папки проекта запустите PostgreSQL и приложение с JDK 21
 
 ```powershell
 docker compose up -d
